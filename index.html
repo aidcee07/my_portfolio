@@ -97,6 +97,64 @@
         </ul>
     </section>  
 
-    
+    <!--Goals-->
+    <section class="page" id="Goals">
+        <a href="#menu" class="back" aria-label="Back to menu">&#8593;</a>
+        <h2>Goals</h2>
+        <ul>
+            <li>Become a software engineer</li>
+            <li>Write a book</li>
+            <li>Run a marathon</li>
+        </ul>
+    </section>  
+
+    <!--GALLERY + CONTACTS-->
+    <footer class="page contacts" id="contatcts">
+        <a href="#menu" class="back" aria-label="Back to menu">&#8593;</a>
+        <div class="gallery">
+            <h2>Gallery</h2>
+            <div>Photo</div>
+            <div>Photo</div>
+            <div>Photo</div>
+            <div>Photo</div>
+            <div>Photo</div>
+            <div>Photo</div>
+        </div>
+            
+    <h2>Contacts</h2>
+        <ul>
+            <li>Email: adrianb.cea711@gmail.com</li>
+            <li>Cellphone No.: 0962 736 8038</li>
+            <li>GitHub: <a href="https://github.com/aidcee07">github.com/aidcee07</a></li>
+        </ul>
+        <p class="end">&#10024; Thank you for visiting &#10024;</p>
+    </footer>
+
+    <script>
+        const search = document.getElementById('search');
+        const cards = document.querySelectorAll('.card');
+        const noResults = document.getElementById('no-results');
+
+        function filterCards() {
+            const q = search.value.trim().toLowerCase();
+            let shown = 0;
+            cards.forEach(card => {
+                const text = (card.textContent + ' ' + card.dataset.keywords).toLowerCase();
+                const match = text.includes(q);
+                card.style.display = match ? '' : 'none';
+                if (match) shown++;
+            });
+            noResults.hidden = shown !== 0;
+        }
+
+        search.addEventListener('input', filterCards);
+        search.addEventListener('keydown', e => {
+            if (e.key === 'Enter') {
+                filterCards();
+                document.getElementById('menu').scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    </script>
+</body>
 
 </html>
