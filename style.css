@@ -16,9 +16,9 @@ html { scroll-behavior: smooth; }
 
 body {
     font-family:'Courier Prime', 'Courier New', monospace;
-    color: var(--ink);
+    color: var(--cream-light);
     line-height: 1.8;
-    background: linear-gradient(180deg, var(--cream-light) 0%, var(--cream) 100%);
+    background: #2b1a10;
     background-attachment: fixed;
 }
 
@@ -31,7 +31,7 @@ a { color: var(--red); }
     display: flex;
     flex-direction: column;
     padding: 20px 6%;
-    background: linear-gradient( circle at 50% 40%, #4a2c1a 0%, var(--espresso) 70%);
+    background: #2b1a10;
     color: var(--cream-light);
 
 }
