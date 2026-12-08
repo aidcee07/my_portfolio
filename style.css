@@ -18,7 +18,7 @@ body {
     font-family:'Courier Prime', 'Courier New', monospace;
     color: var(--ink);
     line-height: 1.8;
-    background-color: linear-gradient(180deg, var(--cream-light) 0%, var(--cream) 100%);
+    background: linear-gradient(180deg, var(--cream-light) 0%, var(--cream) 100%);
     background-attachment: fixed;
 }
 
