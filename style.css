@@ -216,3 +216,7 @@ a { color: var(--red); }
     .topbar { flex-direction: column; align-items:flex-start;}
     #search { max-width: 100%; }
 }
+
+#Favorites li li {
+    font-weight:400;
+}
