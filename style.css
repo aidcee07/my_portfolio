@@ -80,7 +80,7 @@ a { color: var(--red); }
 .hero h1 { font-size: clamp(2.2rem, 7vw, 4.5rem); line-height: 1.2; letter-spacing: 2px; }
 .hero p {
     margin-top: 18px;
-    font-family: 'Cormorant Garamond', serif;
+    font-family: 'Over the Rainbow', cursive;
     font-style: italic;
     font-size: 1.8rem;
     color: var(--tan);
